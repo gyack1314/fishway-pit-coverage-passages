@@ -1,0 +1,53 @@
+{
+  "route": {
+    "left": [
+      "loA",
+      "hiA",
+      "exit"
+    ],
+    "right": [
+      "loB",
+      "hiB",
+      "exit"
+    ]
+  },
+  "reader_groups": {
+    "ga": [
+      "loA",
+      "hiA"
+    ],
+    "gb": [
+      "loB",
+      "hiB"
+    ],
+    "gx": [
+      "exit"
+    ],
+    "spare": [
+      "hiA",
+      "hiB"
+    ]
+  },
+  "interference": [
+    [
+      "hiA",
+      "hiB"
+    ],
+    [
+      "hiB",
+      "exit"
+    ]
+  ],
+  "tags": [
+    "T11",
+    "T12",
+    "T17"
+  ],
+  "observation": {
+    "max_gap_s": {
+      "left": 12,
+      "right": 20
+    },
+    "period_s": 45
+  }
+}
